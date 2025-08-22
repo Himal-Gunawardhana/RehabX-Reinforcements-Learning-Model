@@ -751,16 +751,16 @@ if __name__ == "__main__":
     profile = PatientProfile(
         patient_id="P001",
         age=62,
-        max_elbow_deg=5,
-        fatigue_score=3.5,
+        max_elbow_deg=45,
+        fatigue_score=1,
         stroke_since=date(2024, 5, 1),
         rehab_since=date(2024, 8, 1),
-        ability_pinky=0.2,
-        ability_ring=0.25,
-        ability_middle=0.3,
-        ability_index=0.35,
-        ability_thumb=0.2,
-        ability_wrist=0.3,
+        ability_pinky=0.9,
+        ability_ring=0.9,
+        ability_middle=0.8,
+        ability_index=0.65,
+        ability_thumb=0.7,
+        ability_wrist=0.8,
     )
 
     system = ContinuousLearningSystem()
@@ -784,6 +784,6 @@ if __name__ == "__main__":
     print("Outcome stored:", ok)
 
     # Second prediction to show it still runs and can adapt later
-    print("\n>> Second plan after logging outcomes…")
-    result2 = system.predict_exercise_plan(profile, blocks=5)
-    print(f"New Confidence: {result2['confidence_score']:.2f}")
+    #print("\n>> Second plan after logging outcomes…")
+    #result2 = system.predict_exercise_plan(profile, blocks=5)
+    #print(f"New Confidence: {result2['confidence_score']:.2f}")
