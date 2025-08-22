@@ -1,0 +1,9 @@
+stable-baselines3==2.2.1
+gymnasium==0.29.1
+torch
+numpy
+pydantic
+pandas<3
+tabulate
+tqdm>=4.65
+rich>=13.0
